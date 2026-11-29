@@ -176,6 +176,16 @@ GPM-IMERG와 지상 강수자료의 비교는 여러 선행연구에서 수행�
 ## 3. 연구 목적 {#objectives}
 
 <p align="center">
+  <a href="#figure-6-3-1"
+     style="display: inline-block; padding: 11px 22px;
+            background-color: #2563eb; color: white;
+            border-radius: 8px; text-decoration: none;
+            font-weight: 600;">
+    세부목적 3 분석 과정 바로가기 ↓
+  </a>
+</p>
+
+<p align="center">
   <img src="./figures/연구질문_세부목적_최종_4개_수정.png"
        alt="연구질문 1~4와 세부목적 1~4의 대응 관계"
        style="width: 1100px; max-width: 100%; height: auto;">
@@ -652,6 +662,8 @@ ASOS 원본 강수량이 공란인 날짜를 제외한 **691건**에서는 r이 
 고도 표준편차는 부산 **126.32m**, 창원 **123.48m**, 울산 **64.06m** 순으로 나타났다. 평균 경사도는 창원 **19.54°**, 부산 **13.49°**, 울산 **8.49°**였으며, 고지대 면적 비율도 창원 **38.82%**, 부산 **32.72%**, 울산 **7.59%** 순이었다.
 
 같은 지점의 460일 평균편차(Bias)는 부산 **−2.06mm**, 창원 **−0.70mm**, 울산 **+0.71mm**로 나타나 부산·창원에서는 평균 과소추정, 울산에서는 평균 과대추정이 확인되었다. 460일 평균절대오차(MAE)는 부산 **6.55mm**, 창원 **5.72mm**, 울산 **4.42mm** 순이었다. 지형 기복과 편차의 지점별 값을 표 6.3.1에 함께 제시하였다.
+
+<div id="figure-6-3-1" style="scroll-margin-top: 20px;"></div>
 
 ![부산·울산·창원 GPM 격자 내 DEM 지형 고도 분포](./figures/figure_subgoal3_new_1_dem.png)
 
