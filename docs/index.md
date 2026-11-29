@@ -175,13 +175,11 @@ GPM-IMERG와 지상 강수자료의 비교는 여러 선행연구에서 수행�
 
 ## 3. 연구 목적 {#objectives}
 
-<p align="center">
+<p align="right" style="margin: 0 0 8px 0;">
   <a href="#figure-6-3-1"
-     style="display: inline-block; padding: 11px 22px;
-            background-color: #2563eb; color: white;
-            border-radius: 8px; text-decoration: none;
-            font-weight: 600;">
-    세부목적 3 분석 과정 바로가기 ↓
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    세부목적 3 분석 과정 ↗
   </a>
 </p>
 
