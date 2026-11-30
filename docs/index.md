@@ -492,6 +492,15 @@ ASOS 원본 일강수량의 공란 **689건**은 기상청의 강수량 기입 �
 ### 6.1.3 GPM-IMERG와 ASOS 일강수량 산점도
 
 
+<div id="pres-611" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-711"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    표본별 오차 비교 ↗
+  </a>
+</p>
+
 ![그림 6.1.1. GPM-IMERG와 ASOS 전체 일강수량 산점도](figures/figure1_scatter.png)
 
 
@@ -583,6 +592,15 @@ ASOS 원본 강수량이 공란인 날짜를 제외한 **691건**에서는 r이 
 
 지점별 일강수량 편차(GPM - ASOS)가 어떤 범위에 퍼져 있는지 확인하기 위해 박스플롯을 비교하였다.
 
+<div id="pres-623" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-discuss-72"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    7.2절 토의로 이동 ↗
+  </a>
+</p>
+
 <p align="center">
   <img src="./figures/fig_subgoal2_bias_boxplot.png" alt="관측지점별 일강수량 편차 분포 박스플롯" width="95%">
 </p>
@@ -667,6 +685,14 @@ ASOS 원본 강수량이 공란인 날짜를 제외한 **691건**에서는 r이 
 
 <div id="figure-6-3-1" style="scroll-margin-top: 20px;"></div>
 
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-645"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    연구결과 종합 보기 ↗
+  </a>
+</p>
+
 ![부산·울산·창원 GPM 격자 내 DEM 지형 고도 분포](./figures/figure_subgoal3_new_1_dem.png)
 
 *그림 6.3.1. 부산(159), 울산(152), 창원(155) 관측지점이 포함된 GPM 격자의 DEM 지형 고도 분포. 붉은 별은 ASOS 관측소 위치이며, 색상은 해발고도(m)를 나타낸다. 각 지점의 지도는 같은 고도 색상 범위를 사용한다. 자료: Copernicus DEM GLO-30.*
@@ -708,6 +734,15 @@ ASOS 원본 강수량이 공란인 날짜를 제외한 **691건**에서는 r이 
 | 창원 | 100 | -0.233 |
 
 상관계수는 부산 **−0.160**, 울산 **−0.234**, 창원 **−0.233**으로 모두 약한 음의 값을 보였다. 따라서 분석한 100일 자료에서는 강수 공간변동계수가 증가하는 날짜에 GPM–ASOS 절대편차도 함께 증가하는 양의 상관관계가 관찰되지 않았다.
+
+<div id="pres-634" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-731"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    CV 개념도 ↗
+  </a>
+</p>
 
 ![지점별 강수 공간변동계수와 GPM–ASOS 일강수량 절대편차 산점도](./figures/figure_subgoal3_new_4_cv_scatter.png)
 
@@ -761,6 +796,15 @@ ASOS 원본 강수량이 공란인 날짜를 제외한 **691건**에서는 r이 
 ASOS 관측 일강수량이 0 mm인 구간에서 세 지점의 Bias는 모두 양수였으며, 부산 +0.63 mm, 울산 +0.87 mm, 창원 +0.71 mm로 나타났다. 0 mm 초과~10 mm 미만 구간에서도 부산 +3.43 mm, 울산 +2.74 mm, 창원 +3.62 mm로 세 지점 모두 평균적으로 GPM-IMERG 추정량이 ASOS 관측량보다 높았다.
 
 10 mm 이상~30 mm 미만 구간에서는 부산(+1.46 mm)과 울산(+1.89 mm)의 Bias가 양수인 반면, 창원(−3.92 mm)은 음수로 나타나 지점별로 편차 방향이 달랐다. 30 mm 이상 구간에서는 부산 −28.83 mm, 울산 −7.25 mm, 창원 −13.77 mm로 세 지점 모두 음의 Bias를 보였으며, 음의 편차 크기는 부산에서 가장 컸다.
+
+<div id="pres-642" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-741"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    점 관측과 격자 비교 ↗
+  </a>
+</p>
 
 ![ASOS 강수 규모별 GPM-IMERG 평균편차](figures/figure_subgoal3_1_bias_by_rain.png)
 
@@ -816,6 +860,15 @@ ASOS 관측 일강수량이 0 mm인 구간에서 세 지점의 Bias는 모두 �
 
 이러한 강수 규모별 분석 결과를 앞선 세부목적 3의 지형 분석 결과와 함께 살펴보면, 부산과 창원의 GPM 격자는 울산보다 고도 표준편차가 높아 지형 기복이 상대적으로 크게 나타났다. 또한 30mm 이상 강수 구간의 평균편차(Bias)는 부산 −28.83mm, 창원 −13.77mm, 울산 −7.25mm로, 지형 기복이 상대적으로 큰 부산과 창원에서 울산보다 강한 강수의 평균 과소추정 폭이 크게 나타나는 양상이 확인되었다.
 
+<div id="pres-645" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-611"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    세부목적 1 전체 산점도 ↗
+  </a>
+</p>
+
 <p align="center">
   <img src="./figures/research_results_summary_4objectives.png"
        alt="GPM-IMERG와 ASOS 일강수량 세부목적 1~4 연구결과 종합 요약"
@@ -834,6 +887,15 @@ ASOS 관측 일강수량이 0 mm인 구간에서 세 지점의 Bias는 모두 �
 
 **분석 대상의 구성도 전체 평가값에 영향을 주었다.** ASOS 무강수일을 포함한 전체 자료보다 실제 ASOS 강수일만 선택했을 때 상관계수는 낮아지고 MAE는 커졌다(표 6.1.2). 이는 동일 자료라도 무강수일을 다수 포함한 전체 평가값이 강수 발생일의 정량적 오차 수준을 그대로 대표하지는 않음을 뜻한다. 또한 IMERG 보정 자료는 비보정 자료보다 전체 Bias와 RMSE가 작았지만 MAE 차이는 매우 작았다(6.1.2절). IMERG Final Run의 지상 강수자료 보정이 월 단위 강수 분석을 활용한다는 점을 고려하면, 이러한 보정이 개별 날짜·관측지점의 차이를 모두 없애지는 못한다는 해석이 가능하다[[15]](#ref-15).
 
+<div id="pres-711" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-623"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    세부목적 2 편차 분포 ↗
+  </a>
+</p>
+
 <p align="center">
   <img src="./figures/figure3_sensitivity.png"
        alt="분석 표본 선택에 따른 통계 비교"
@@ -841,6 +903,8 @@ ASOS 관측 일강수량이 0 mm인 구간에서 세 지점의 Bias는 모두 �
 </p>
 
 *그림 7.1.1. 분석 표본에 따른 일치도 및 오차지표 비교(그림 6.1.3 재인용).*
+
+<div id="pres-discuss-72" style="scroll-margin-top: 20px;"></div>
 
 ### 7.2 지점별 편차 차이와 상쇄 효과
 
@@ -852,11 +916,28 @@ ASOS 관측 일강수량이 0 mm인 구간에서 세 지점의 Bias는 모두 �
 
 ### 7.3 지형 기복 및 강수 공간변동성과 편차의 관련성
 
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-634"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    CV 상관분석 산점도 ↗
+  </a>
+</p>
+
 세부목적 3의 지형 분석에서는 부산·창원의 GPM 격자가 울산보다 고도 표준편차가 크고, 두 지점의 평균절대오차도 상대적으로 큰 양상을 확인하였다. 복잡한 지형에서는 **지형에 따른 강수의 발생·분포 차이와 격자 내부의 공간적 불균일성**이 점 관측과 격자 추정 사이의 차이에 관련될 수 있다. 실제로 Li 외(2022)는 중국 쓰촨성의 여름철 IMERG 평가에서 고도·경사도 등 지리적 특성과 오차지표의 공간적 관련성을 분석하여, 위성 강수 추정 오차가 지리적 조건에 따라 달라질 수 있음을 보고하였다[[22]](#ref-22). 이러한 선행연구는 우리 조가 지형 기복을 지점별 편차와 함께 비교한 이유를 뒷받침한다.
 
 그렇다고 우리 결과가 지형 기복이 커질수록 모든 오차지표가 같은 순서로 증가한다는 뜻은 아니다. 평균 경사도와 고지대 면적 비율은 창원에서 가장 높았지만, MAE는 부산에서 가장 컸다(표 6.3.1). 즉 부산·창원과 울산 사이의 공통적인 양상은 있었으나, 개별 지형지표와 오차지표의 순위가 모두 일치하지는 않았다. **지형 외에도 지점별 강수 규모와 강수 발생 위치 등의 조건이 함께 달라질 수 있으므로**, 세 지점의 비교는 지형과 편차 사이의 단순한 일대일 대응으로 해석하기 어렵다.
 
 한편 격자 내부 강수 공간변동계수(CV)가 큰 날짜일수록 GPM–ASOS 절대편차도 클 것이라는 예상과 달리, 공통 강수일 100일의 상관계수는 세 지점에서 모두 약한 음의 값을 보였다(표 6.3.3). 이를 해석할 때에는 CV와 절대편차가 서로 다른 성격의 지표라는 점이 중요하다. CV는 격자 내부 강수량의 표준편차를 평균으로 나눈 *상대적* 변동성 지표여서, **공간표준편차가 같더라도 평균 강수량이 작으면 값이 커질 수 있다.** 반면 절대편차는 GPM과 ASOS 강수량의 차이를 mm 단위로 나타낸 값이다. 따라서 강수 규모의 차이가 두 지표의 관계에 함께 반영되었을 가능성이 있으며, CV가 높다는 사실만으로 지점 강수량의 절대오차가 크다고 예상하기는 어렵다.
+
+<div id="pres-731" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-642"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    세부목적 4 Bias 결과 ↗
+  </a>
+</p>
 
 <p align="center">
   <img src="./figures/figure_discussion_7_3_cv_example.png"
@@ -876,6 +957,15 @@ Da Silva 외(2021)는 동남아시아 해양성 지역에서 격자 내부 강�
 
 반대로 30mm 이상 강수 구간에서 나타난 큰 평균 과소추정은 **관측소 주변의 강수가 격자 내 다른 위치보다 강했을 가능성**과 연결해 볼 수 있다. 이 경우 한 지점에서 측정된 큰 일강수량과 격자 규모의 추정값 사이에 차이가 발생할 수 있다. Da Silva 외(2021)는 강수 극값을 개별 우량계와 위성 격자로 비교할 때 격자 내부 강수의 공간적 차이 때문에 상당한 대표성 오차가 발생할 수 있음을 보여주었다[[21]](#ref-21). 또한 IMERG의 다중위성 결합·시간 보간 및 월 단위 지상자료 보정은 일별·국지적 강수 극값을 모두 정확하게 재현하는 절차와는 다르다[[15]](#ref-15). 이러한 자료 특성은 강한 강수에서 큰 차이가 발생할 수 있는 근거이지만, 본 연구에서는 호우 사례별 강수의 실제 공간분포와 추정 알고리즘의 기여도를 각각 분리해 측정하지는 않았다.
 
+<div id="pres-741" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-742"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    Bias 기여도 분석 ↗
+  </a>
+</p>
+
 <p align="center">
   <img src="./figures/figure_discussion_7_4_asos_500m_comparison_v2.png"
        alt="점 관측과 공간 평균의 차이 및 부산 강수 사례"
@@ -887,6 +977,15 @@ Da Silva 외(2021)는 동남아시아 해양성 지역에서 격자 내부 강�
 기존 연구와 비교하면 편차 방향은 연구 조건에 따라 달랐다. 이주원·이은희(2018)는 일부 강한 강수 기준에서 IMERG의 과대추정 경향을 보고하였고[[17]](#ref-17), 백종진 외(2018)도 국내 92개 ASOS 지점과의 비교에서 약한 전체 과대추정 및 여름철의 큰 오차를 보고하였다[[18]](#ref-18). 반면 정임국 외(2024)의 국내 시간강수량 비교에서는 GPM이 ASOS보다 과소추정하는 경향이 확인되었다[[19]](#ref-19). 이는 우리 연구의 강한 강수 과소추정이 모든 지역·제품·시간 단위에서 동일하게 나타나는 보편적인 현상은 아니라는 점을 보여준다. 특히 우리 연구는 ASOS 관측 일강수량을 기준으로 강수 구간을 나누었다는 점에서 각 선행연구의 분석 기준과 구분된다. 또한 **특정 강수량 범위에 속하는 자료를 선택하는 방식 자체가 구간별 평균편차에 영향을 줄 가능성**도 있으므로, 강수 규모별 편차의 방향을 위성의 강수 탐지·추정 과정만으로 설명하기는 어렵다.
 
 강수 구간별 전체 Bias 기여도는 세부목적 2에서 관측된 지점 간 차이도 설명한다. 부산에서는 30mm 이상 구간의 큰 음의 기여가 30mm 미만 세 구간의 양의 기여보다 크게 나타나 전체 평균편차가 음수로 나타났다. 창원에서는 10mm 이상~30mm 미만 구간에서도 음의 기여가 확인되었으며, 특히 30mm 이상 구간의 음의 기여가 크게 작용하였다. 반면 울산에서는 30mm 미만 구간의 양의 기여가 30mm 이상 구간의 음의 기여보다 컸다(표 6.4.4). 따라서 과대추정이 발생한 날짜 수는 더 많지만 부산·창원의 평균편차가 음수였던 현상은 **강수 구간별 발생 빈도와 편차 크기가 결합한 통계적 결과**로 설명할 수 있다. 다만 편차가 형성된 물리적 과정까지 규명하려면 시간 단위 강수 및 호우 사례의 공간분포를 추가 분석해야 한다.
+
+<div id="pres-742" style="scroll-margin-top: 20px;"></div>
+<p align="right" style="margin: 0 0 8px 0;">
+  <a href="#pres-81"
+     style="font-size: 12px; color: #888;
+            text-decoration: none;">
+    결론 핵심 고려사항 ↗
+  </a>
+</p>
 
 <p align="center">
   <img src="./figures/figure_subgoal3_3_bias_contribution.png"
@@ -939,6 +1038,8 @@ Da Silva 외(2021)는 동남아시아 해양성 지역에서 격자 내부 강�
 다만 본 연구는 부산·울산·창원 3개 관측지점의 5개 여름철 자료를 대상으로 하였으므로, 결과를 동남권 전체나 다른 계절로 일반화하기 어렵다. 또한 지형 및 강수 공간변동성이 편차의 직접적인 원인임을 규명하거나 홍수 예측 성능을 검증한 것은 아니다. 향후에는 관측지점과 분석기간을 확대하고, 시간 단위 강수자료와 레이더 자료를 결합하여 지점별·강수 규모별 편차의 원인을 추가로 검토할 필요가 있다.
 
 이러한 결과를 종합하면, GPM-IMERG를 동남권 여름철 강수 분석에 활용할 때 전체 상관계수나 평균편차만으로 자료의 적합성을 판단하기보다 **MAE·RMSE와 관측지점별·강수 규모별 편차를 함께 고려할 필요가 있다.** 특히 강한 강수의 정량적 평가에서는 IMERG 추정값만을 단독으로 사용하기보다 **ASOS 등 지상 관측자료와 교차 확인하는 것이 적절**하며, 특정 지점에서 확인한 편차 경향을 다른 지점에 일률적으로 적용하는 것도 주의해야 한다. 본 연구는 부산·울산·창원의 실제 관측자료를 바탕으로 위성 강수자료의 활용 시 고려해야 할 조건을 제시하였다는 점에서 의의가 있다. 나아가 이러한 결과는 집중호우 대응과 수자원 관리 등에 활용되는 **강수정보의 신뢰성을 검토하기 위한 기초자료로 활용될 수 있다.**
+
+<div id="pres-81" style="scroll-margin-top: 20px;"></div>
 
 <p align="center">
   <img src="./figures/figure_conclusion_8_four_checks.png"
